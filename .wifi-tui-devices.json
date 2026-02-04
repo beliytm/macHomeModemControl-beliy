@@ -1,0 +1,165 @@
+{
+  "devices": [
+    {
+      "id": "64:dd:68:69:a5:28",
+      "mac": "64:dd:68:69:a5:28",
+      "ip": "192.168.1.1",
+      "hostname": "home",
+      "isOnline": false,
+      "isBlocked": false,
+      "firstSeen": 1770155596014,
+      "lastSeen": 1770227145184
+    },
+    {
+      "id": "ff:ff:ff:ff:ff:ff",
+      "mac": "ff:ff:ff:ff:ff:ff",
+      "ip": "192.168.1.255",
+      "hostname": "",
+      "isOnline": false,
+      "isBlocked": false,
+      "firstSeen": 1770155596014,
+      "lastSeen": 1770227145184
+    },
+    {
+      "id": "5a:9d:45:56:a2:79",
+      "mac": "5a:9d:45:56:a2:79",
+      "ip": "192.168.1.122",
+      "hostname": "",
+      "isOnline": false,
+      "isBlocked": false,
+      "firstSeen": 1770155621018,
+      "lastSeen": 1770157301897
+    },
+    {
+      "id": "64:dd:68:69:a5:2b",
+      "mac": "64:dd:68:69:a5:2b",
+      "ip": "Unknown",
+      "hostname": "",
+      "isOnline": false,
+      "isBlocked": false,
+      "firstSeen": 1770157010659,
+      "lastSeen": 1770157010659
+    },
+    {
+      "id": "50:2e:91:b0:c6:9a",
+      "mac": "50:2e:91:b0:c6:9a",
+      "ip": "Unknown",
+      "hostname": "Unknown",
+      "customName": "sd",
+      "isOnline": false,
+      "isBlocked": false,
+      "firstSeen": 1770167457511,
+      "lastSeen": 1770226069092
+    },
+    {
+      "id": "c2:9e:b0:7f:52:24",
+      "mac": "c2:9e:b0:7f:52:24",
+      "ip": "Unknown",
+      "hostname": "Unknown",
+      "isOnline": false,
+      "isBlocked": false,
+      "firstSeen": 1770168198369,
+      "lastSeen": 1770175369451
+    },
+    {
+      "id": "e6:3e:de:2f:5b:41",
+      "mac": "e6:3e:de:2f:5b:41",
+      "ip": "192.168.1.184",
+      "hostname": "MacBookAir",
+      "isOnline": true,
+      "isBlocked": false,
+      "firstSeen": 1770168198369,
+      "lastSeen": 1770227143702
+    },
+    {
+      "id": "b6:0d:e7:25:61:df",
+      "mac": "b6:0d:e7:25:61:df",
+      "ip": "192.168.1.33",
+      "hostname": "Unknown",
+      "isOnline": false,
+      "isBlocked": false,
+      "firstSeen": 1770168198369,
+      "lastSeen": 1770226405407
+    },
+    {
+      "id": "5a:30:ab:0d:ea:4b",
+      "mac": "5a:30:ab:0d:ea:4b",
+      "ip": "192.168.1.190",
+      "hostname": "2109119DG",
+      "isOnline": true,
+      "isBlocked": false,
+      "firstSeen": 1770168198369,
+      "lastSeen": 1770227143702
+    },
+    {
+      "id": "fe:93:55:43:df:fa",
+      "mac": "fe:93:55:43:df:fa",
+      "ip": "Unknown",
+      "hostname": "Unknown",
+      "isOnline": false,
+      "isBlocked": false,
+      "firstSeen": 1770168198369,
+      "lastSeen": 1770168198369
+    },
+    {
+      "id": "8e:3b:65:37:37:7e",
+      "mac": "8e:3b:65:37:37:7e",
+      "ip": "Unknown",
+      "hostname": "Unknown",
+      "isOnline": false,
+      "isBlocked": false,
+      "firstSeen": 1770168198369,
+      "lastSeen": 1770168198369
+    },
+    {
+      "id": "aa:c9:93:9c:aa:b5",
+      "mac": "aa:c9:93:9c:aa:b5",
+      "ip": "Unknown",
+      "hostname": "Unknown",
+      "isOnline": false,
+      "isBlocked": false,
+      "firstSeen": 1770168198369,
+      "lastSeen": 1770168198369
+    },
+    {
+      "id": "44:38:e8:f9:e1:9c",
+      "mac": "44:38:e8:f9:e1:9c",
+      "ip": "192.168.1.12",
+      "hostname": "msi.home",
+      "isOnline": false,
+      "isBlocked": false,
+      "firstSeen": 1770220294749,
+      "lastSeen": 1770225152314
+    },
+    {
+      "id": "ae:29:53:92:f6:c7",
+      "mac": "ae:29:53:92:f6:c7",
+      "ip": "192.168.1.254",
+      "hostname": "",
+      "isOnline": true,
+      "isBlocked": true,
+      "firstSeen": 1770221106069,
+      "lastSeen": 1770227145184
+    }
+  ],
+  "deleted": [
+    "00:15:af:98:4d:a7",
+    "76:b6:6a:81:cd:59",
+    "42:c8:16:ff:d1:c0",
+    "4a:6e:ef:d2:11:6f",
+    "aa:82:71:c3:31:b5",
+    "b2:e3:f6:85:59:11",
+    "5a:9f:d4:16:b2:de",
+    "56:de:50:c2:fc:c6",
+    "2a:e9:48:84:71:18",
+    "06:4e:ef:da:24:ae",
+    "8e:84:5c:e5:d1:f3",
+    "d2:10:f8:07:40:d7",
+    "ea:64:44:d0:c7:22",
+    "06:18:50:94:f2:da",
+    "f8:89:d2:8d:63:11",
+    "f2:3a:fb:f6:95:ea",
+    "74:4c:a1:da:8e:ff",
+    "ae:29:53:92:f6:c7"
+  ]
+}

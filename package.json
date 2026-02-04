@@ -1,0 +1,28 @@
+{
+  "name": "wifi-tui",
+  "version": "1.0.0",
+  "description": "WiFi device monitoring with TUI interface",
+  "main": "dist/main.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/main.js",
+    "dev": "ts-node src/main.ts",
+    "unified": "ts-node src/main-unified.ts",
+    "simple": "ts-node src/main-simple.ts",
+    "test": "jest",
+    "router:explore": "ts-node tools/router-explorer.ts",
+    "router:example": "ts-node examples/router-usage.ts"
+  },
+  "keywords": ["wifi", "tui", "monitoring", "ncurses"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "blessed": "^0.1.81",
+    "@types/blessed": "^0.1.21"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0",
+    "ts-node": "^10.9.0"
+  }
+}

@@ -1,0 +1,8 @@
+_ref/
+node_modules/
+dist/
+*.lock
+*.png
+*.jpg
+*.ico
+logs/*.log

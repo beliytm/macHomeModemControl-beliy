@@ -1,0 +1,6 @@
+# Files GPT should NOT read (saves tokens)
+_ref/
+node_modules/
+dist/
+*.lock
+*.png

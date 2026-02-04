@@ -1,0 +1,50 @@
+[INFO] 2026-02-03T21:56:46.441Z logger.ts:81: RouterModule initializing
+[INFO] 2026-02-03T21:56:46.441Z logger.ts:81: Attempting router login...
+[INFO] 2026-02-03T21:56:46.442Z logger.ts:81: Fetching login page to analyze...
+[INFO] 2026-02-03T21:56:46.752Z logger.ts:81: Main page: status=200, cookies=0
+[INFO] 2026-02-03T21:56:46.752Z logger.ts:81: Trying login endpoint: /UserLogin
+[INFO] 2026-02-03T21:56:47.116Z logger.ts:81: Login response: /UserLogin, status=200, cookies=1, body={"sessionkey":528783875446721,"ThemeColor":"","changePw":false,"showSkipBtn":false,"quickStart":false,"hideQuickStartSkipBtn":false,"loginAccount":"admin","loginLevel":"medium","result":"ZCFG_SUCCESS"}
+[INFO] 2026-02-03T21:56:47.117Z logger.ts:81: Got 1 cookies: Session=14eNkj4LHAs1gyQYAduY21BrHbsRdYkb
+[INFO] 2026-02-03T21:56:47.117Z logger.ts:81: Login JSON: {"sessionkey":528783875446721,"ThemeColor":"","changePw":false,"showSkipBtn":false,"quickStart":false,"hideQuickStartSkipBtn":false,"loginAccount":"admin","loginLevel":"medium","result":"ZCFG_SUCCESS"}
+[INFO] 2026-02-03T21:56:47.118Z logger.ts:81: Saved sessionkey: 528783875446721
+[INFO] 2026-02-03T21:56:47.118Z logger.ts:81: Login successful via JSON response!
+[INFO] 2026-02-03T21:56:47.118Z logger.ts:81: Router login successful (form-based)
+[INFO] 2026-02-03T21:56:47.632Z logger.ts:81: Loaded 5 devices from history
+[INFO] 2026-02-03T21:56:47.632Z logger.ts:81: RouterModule initializing
+[INFO] 2026-02-03T21:56:47.632Z logger.ts:81: Attempting router login...
+[INFO] 2026-02-03T21:56:47.633Z logger.ts:81: Fetching login page to analyze...
+[INFO] 2026-02-03T21:56:47.712Z logger.ts:81: Main page: status=200, cookies=1
+[INFO] 2026-02-03T21:56:47.712Z logger.ts:81: Trying login endpoint: /UserLogin
+[INFO] 2026-02-03T21:56:48.085Z logger.ts:81: Login response: /UserLogin, status=200, cookies=1, body={"sessionkey":967868935223278,"ThemeColor":"","changePw":false,"showSkipBtn":false,"quickStart":false,"hideQuickStartSkipBtn":false,"loginAccount":"admin","loginLevel":"medium","result":"ZCFG_SUCCESS"}
+[INFO] 2026-02-03T21:56:48.086Z logger.ts:81: Got 1 cookies: Session=14eNkj4LHAs1gyQYAduY21BrHbsRdYkb
+[INFO] 2026-02-03T21:56:48.086Z logger.ts:81: Login JSON: {"sessionkey":967868935223278,"ThemeColor":"","changePw":false,"showSkipBtn":false,"quickStart":false,"hideQuickStartSkipBtn":false,"loginAccount":"admin","loginLevel":"medium","result":"ZCFG_SUCCESS"}
+[INFO] 2026-02-03T21:56:48.086Z logger.ts:81: Saved sessionkey: 967868935223278
+[INFO] 2026-02-03T21:56:48.086Z logger.ts:81: Login successful via JSON response!
+[INFO] 2026-02-03T21:56:48.087Z logger.ts:81: Router login successful (form-based)
+[INFO] 2026-02-03T21:56:48.163Z logger.ts:81: Stats updated
+[INFO] 2026-02-03T21:56:48.218Z logger.ts:81: Total unique devices from router: 0
+[INFO] 2026-02-03T21:56:54.346Z logger.ts:81: Total unique devices from router: 0
+[INFO] 2026-02-03T21:57:00.339Z logger.ts:81: Total unique devices from router: 0
+[INFO] 2026-02-03T21:57:07.430Z logger.ts:81: Total unique devices from router: 0
+[INFO] 2026-02-03T21:57:12.373Z logger.ts:81: Total unique devices from router: 0
+[INFO] 2026-02-03T21:57:18.408Z logger.ts:81: Total unique devices from router: 0
+[INFO] 2026-02-03T21:57:24.385Z logger.ts:81: Total unique devices from router: 0
+[INFO] 2026-02-03T21:57:30.401Z logger.ts:81: Total unique devices from router: 0
+[INFO] 2026-02-03T21:57:37.381Z logger.ts:81: Total unique devices from router: 0
+[INFO] 2026-02-03T21:57:43.074Z logger.ts:81: Total unique devices from router: 0
+[INFO] 2026-02-03T21:57:48.438Z logger.ts:81: Total unique devices from router: 0
+[INFO] 2026-02-03T21:57:54.424Z logger.ts:81: Total unique devices from router: 0
+[INFO] 2026-02-03T21:58:00.455Z logger.ts:81: Total unique devices from router: 0
+[INFO] 2026-02-03T21:58:06.446Z logger.ts:81: Total unique devices from router: 0
+[INFO] 2026-02-03T21:58:12.455Z logger.ts:81: Total unique devices from router: 0
+[INFO] 2026-02-03T21:58:18.446Z logger.ts:81: Total unique devices from router: 0
+[INFO] 2026-02-03T21:58:24.470Z logger.ts:81: Total unique devices from router: 0
+[INFO] 2026-02-03T21:58:30.478Z logger.ts:81: Total unique devices from router: 0
+[INFO] 2026-02-03T21:58:36.476Z logger.ts:81: Total unique devices from router: 0
+[INFO] 2026-02-03T21:58:42.479Z logger.ts:81: Total unique devices from router: 0
+[INFO] 2026-02-03T21:58:48.494Z logger.ts:81: Total unique devices from router: 0
+[INFO] 2026-02-03T21:58:54.497Z logger.ts:81: Total unique devices from router: 0
+[INFO] 2026-02-03T21:59:00.504Z logger.ts:81: Total unique devices from router: 0
+[INFO] 2026-02-03T21:59:06.497Z logger.ts:81: Total unique devices from router: 0
+[INFO] 2026-02-03T21:59:12.505Z logger.ts:81: Total unique devices from router: 0
+[INFO] 2026-02-03T21:59:18.576Z logger.ts:81: Total unique devices from router: 0
